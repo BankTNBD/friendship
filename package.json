@@ -15,7 +15,7 @@
     "@mui/material": "^6.4.6",
     "canvas": "^3.0.0-rc3",
     "konva": "^9.3.18",
-    "next": "15.1.7",
+    "next": "15.1.11",
     "react": "^19.0.0",
     "react-color-palette": "^7.3.0",
     "react-dom": "^19.0.0",
